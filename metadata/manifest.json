@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 38,
+  "manifestVersion": 39,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:12:15.015697Z",
+  "generatedAt": "2026-12-20T16:12:35.303792Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 38,
-      "hash": "8781631b6b11debe"
+      "version": 39,
+      "hash": "493ba961b4a7c974"
     },
     "artists": {
-      "version": 37,
-      "hash": "e2ec2ca041a26e0e"
+      "version": 38,
+      "hash": "b9ea54aea9d132f8"
     },
     "genres": {
-      "version": 36,
-      "hash": "870dad2e8c460d0d"
+      "version": 37,
+      "hash": "c7139a7e29bf117f"
     },
     "languages": {
-      "version": 36,
-      "hash": "acc49a90bbc9381f"
+      "version": 37,
+      "hash": "9feb3cfc6740dc95"
     },
     "search": {
-      "version": 37,
-      "hash": "5376b61cfce80a85"
+      "version": 38,
+      "hash": "bf110ee6832c6738"
     }
   },
   "albums": {
@@ -1578,8 +1578,8 @@
     "6227323dafe3": {
       "name": "Idupu Kayitham",
       "partition": "I",
-      "version": 1,
-      "hash": "a4a8c6bb919d08b1"
+      "version": 2,
+      "hash": "8e96f984ff8c233b"
     },
     "93d730ab08cd": {
       "name": "Indra",

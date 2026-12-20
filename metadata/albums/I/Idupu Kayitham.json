@@ -7,7 +7,7 @@
     "genre": "Telugu Soundtrack",
     "language": "Telugu",
     "image": "Idupu Kayitham.png",
-    "songCount": 2
+    "songCount": 6
   },
   "songs": [
     {
@@ -43,6 +43,77 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 4062565
+    },
+    {
+      "id": "a04640342744",
+      "title": "Baraat Beat Song",
+      "normalizedTitle": "baraat beat song",
+      "trackNumber": 3,
+      "duration": "2:22",
+      "durationSeconds": 142,
+      "audio": "Baraat Beat Song.mp3",
+      "composer": "Suresh Bobbili",
+      "singers": [
+        "Suresh Bobbili"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2319926
+    },
+    {
+      "id": "ddb8c797f5dd",
+      "title": "Gogulu Gogulu Song",
+      "normalizedTitle": "gogulu gogulu song",
+      "trackNumber": 4,
+      "duration": "1:55",
+      "durationSeconds": 115,
+      "audio": "Gogulu Gogulu Song.mp3",
+      "composer": "Suresh Bobbili",
+      "singers": [
+        "Abhikya Tanikella",
+        "Taruni",
+        "Rachita Rayaprolu"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 1890682
+    },
+    {
+      "id": "bcb3f7bbfeab",
+      "title": "Panchayithi Song",
+      "normalizedTitle": "panchayithi song",
+      "trackNumber": 5,
+      "duration": "4:12",
+      "durationSeconds": 252,
+      "audio": "Panchayithi Song.mp3",
+      "composer": "Suresh Bobbili",
+      "singers": [
+        "Shruthika Samudrala",
+        "Srinidhi"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4078280
+    },
+    {
+      "id": "21191abc623e",
+      "title": "Ullipoola Song",
+      "normalizedTitle": "ullipoola song",
+      "trackNumber": 6,
+      "duration": "3:03",
+      "durationSeconds": 183,
+      "audio": "Ullipoola Song.mp3",
+      "composer": "Suresh Bobbili",
+      "singers": [
+        "Henagrace"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2971107
     }
   ]
 }
