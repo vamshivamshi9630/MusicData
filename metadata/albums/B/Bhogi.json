@@ -7,7 +7,7 @@
     "genre": "Tollywood Soundtrack",
     "language": "Telugu",
     "image": "Bhogi.png",
-    "songCount": 2
+    "songCount": 5
   },
   "songs": [
     {
@@ -43,6 +43,57 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 4199228
+    },
+    {
+      "id": "692135ee9ccd",
+      "title": "Ganga Theme Song",
+      "normalizedTitle": "ganga theme song",
+      "trackNumber": 3,
+      "duration": "2:24",
+      "durationSeconds": 144,
+      "audio": "Ganga Theme Song.mp3",
+      "composer": "Bheems Ceciroleo",
+      "singers": [
+        "Nalgonda Gaddar Narsanna"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2584400
+    },
+    {
+      "id": "4c6c5da2d925",
+      "title": "Jajanakara Song",
+      "normalizedTitle": "jajanakara song",
+      "trackNumber": 4,
+      "duration": "2:39",
+      "durationSeconds": 159,
+      "audio": "Jajanakara Song.mp3",
+      "composer": "Bheems Ceciroleo",
+      "singers": [
+        "Nalgonda Gaddar Narsanna"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2583470
+    },
+    {
+      "id": "cb9d25c6c5ad",
+      "title": "Oorudisi Song",
+      "normalizedTitle": "oorudisi song",
+      "trackNumber": 5,
+      "duration": "10:43",
+      "durationSeconds": 643,
+      "audio": "Oorudisi Song.mp3",
+      "composer": "Bheems Ceciroleo",
+      "singers": [
+        "Jayasri Pallam"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 10327417
     }
   ]
 }

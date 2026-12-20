@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 42,
+  "manifestVersion": 43,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:13:46.004385Z",
+  "generatedAt": "2026-12-20T16:14:14.713620Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 42,
-      "hash": "e02a0eebb267824b"
+      "version": 43,
+      "hash": "b6e8e1389816e3e5"
     },
     "artists": {
-      "version": 41,
-      "hash": "65b07daab0e149d2"
+      "version": 42,
+      "hash": "e64b074f3a408732"
     },
     "genres": {
-      "version": 40,
-      "hash": "6023e1c62d2475dd"
+      "version": 41,
+      "hash": "fc4e93112e8e180f"
     },
     "languages": {
-      "version": 40,
-      "hash": "8b338b3536fbeeac"
+      "version": 41,
+      "hash": "268e7fa898084a99"
     },
     "search": {
-      "version": 41,
-      "hash": "8be355bba0fb8df7"
+      "version": 42,
+      "hash": "ae42d4a92abdf915"
     }
   },
   "albums": {
@@ -690,8 +690,8 @@
     "1e1392b5ac2a": {
       "name": "Bhogi",
       "partition": "B",
-      "version": 1,
-      "hash": "97143fd0186d9276"
+      "version": 2,
+      "hash": "449cbc01b4d43d18"
     },
     "9eabc6d9a24a": {
       "name": "Biker",
