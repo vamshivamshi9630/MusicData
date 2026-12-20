@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 37,
+  "manifestVersion": 38,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:11:57.419680Z",
+  "generatedAt": "2026-12-20T16:12:15.015697Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 37,
-      "hash": "0931de9faf11c1bd"
+      "version": 38,
+      "hash": "8781631b6b11debe"
     },
     "artists": {
-      "version": 36,
-      "hash": "75692af794cda818"
+      "version": 37,
+      "hash": "e2ec2ca041a26e0e"
     },
     "genres": {
-      "version": 35,
-      "hash": "6b3265f8c80faa36"
+      "version": 36,
+      "hash": "870dad2e8c460d0d"
     },
     "languages": {
-      "version": 35,
-      "hash": "0b0a75754ddb9206"
+      "version": 36,
+      "hash": "acc49a90bbc9381f"
     },
     "search": {
-      "version": 36,
-      "hash": "ea777e7e479af17d"
+      "version": 37,
+      "hash": "5376b61cfce80a85"
     }
   },
   "albums": {
@@ -1700,6 +1700,12 @@
       "partition": "J",
       "version": 1,
       "hash": "1efc0e319e16364a"
+    },
+    "c243aeee16a6": {
+      "name": "January 12 Vidudala",
+      "partition": "J",
+      "version": 1,
+      "hash": "d08416fe3a9e8f5e"
     },
     "bb4b12cca2d3": {
       "name": "Jathi Ratnalu",

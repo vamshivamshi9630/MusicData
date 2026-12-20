@@ -1,0 +1,50 @@
+{
+  "album": {
+    "id": "c243aeee16a6",
+    "name": "January 12 Vidudala",
+    "year": 2027,
+    "musicDirector": "GV Prakash Kumar",
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "January 12 Vidudala.png",
+    "songCount": 2
+  },
+  "songs": [
+    {
+      "id": "b5eb36dce1a0",
+      "title": "Bro Life Song",
+      "normalizedTitle": "bro life song",
+      "trackNumber": 1,
+      "duration": "3:16",
+      "durationSeconds": 196,
+      "audio": "Bro Life Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "Venkatesh",
+        "Kalyan Ram"
+      ],
+      "bitrate": 131455,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3484021
+    },
+    {
+      "id": "2a159e0fe82e",
+      "title": "Diviki Diviki Song",
+      "normalizedTitle": "diviki diviki song",
+      "trackNumber": 2,
+      "duration": "3:06",
+      "durationSeconds": 186,
+      "audio": "Diviki Diviki Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "Madhu Priya",
+        "Haripriya"
+      ],
+      "bitrate": 132502,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3374734
+    }
+  ]
+}
