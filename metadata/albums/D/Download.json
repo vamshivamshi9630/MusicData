@@ -1,0 +1,100 @@
+{
+  "album": {
+    "id": "68ff63fb82e0",
+    "name": "Download",
+    "year": 2026,
+    "musicDirector": "Sandy",
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "Download.png",
+    "songCount": 5
+  },
+  "songs": [
+    {
+      "id": "bcfdc23e3dea",
+      "title": "Bailelli Raaye Bathukamma Song",
+      "normalizedTitle": "bailelli raaye bathukamma song",
+      "trackNumber": 1,
+      "duration": "3:54",
+      "durationSeconds": 234,
+      "audio": "Bailelli Raaye Bathukamma Song.mp3",
+      "composer": "Krishnudu",
+      "singers": [
+        "Saamy Naresh Dubba"
+      ],
+      "bitrate": 128563,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4100006
+    },
+    {
+      "id": "70f9b4feb1a5",
+      "title": "Bangula Song",
+      "normalizedTitle": "bangula song",
+      "trackNumber": 2,
+      "duration": "4:23",
+      "durationSeconds": 263,
+      "audio": "Bangula Song.mp3",
+      "composer": "Madeen Sk",
+      "singers": [
+        "Madhu Priya & Nagavva"
+      ],
+      "bitrate": 125807,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4432820
+    },
+    {
+      "id": "a56363afa252",
+      "title": "Basinga Balaalu Song",
+      "normalizedTitle": "basinga balaalu song",
+      "trackNumber": 3,
+      "duration": "4:21",
+      "durationSeconds": 261,
+      "audio": "Basinga Balaalu Song.mp3",
+      "composer": "Sandy",
+      "singers": [
+        "Sandy"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4185998
+    },
+    {
+      "id": "7b31bbb377a3",
+      "title": "Binde Midha Binde Vetti Song",
+      "normalizedTitle": "binde midha binde vetti song",
+      "trackNumber": 4,
+      "duration": "3:52",
+      "durationSeconds": 232,
+      "audio": "Binde Midha Binde Vetti Song.mp3",
+      "composer": "Sandy",
+      "singers": [
+        "Nagavva",
+        "Srinidhi"
+      ],
+      "bitrate": 128972,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4027436
+    },
+    {
+      "id": "47826587c896",
+      "title": "Bindelu Bindelu Bavayya Song",
+      "normalizedTitle": "bindelu bindelu bavayya song",
+      "trackNumber": 5,
+      "duration": "3:38",
+      "durationSeconds": 218,
+      "audio": "Bindelu Bindelu Bavayya Song.mp3",
+      "composer": "Sandy",
+      "singers": [
+        "GIRAMMA"
+      ],
+      "bitrate": 128696,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3819338
+    }
+  ]
+}

@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 45,
+  "manifestVersion": 46,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:15:08.603814Z",
+  "generatedAt": "2026-12-20T16:20:32.310236Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 45,
-      "hash": "012d1532009dd37a"
+      "version": 46,
+      "hash": "9d3778e567e9a1ad"
     },
     "artists": {
-      "version": 44,
-      "hash": "6829b577ad92e1c1"
+      "version": 45,
+      "hash": "461eaf5f60e1afd5"
     },
     "genres": {
-      "version": 43,
-      "hash": "069df5f9d213dbcc"
+      "version": 44,
+      "hash": "c2069bc6ca72a2fc"
     },
     "languages": {
-      "version": 43,
-      "hash": "7745e0d7b71782e1"
+      "version": 44,
+      "hash": "615c3a88a0a1b423"
     },
     "search": {
-      "version": 44,
-      "hash": "038bffaac1f70cab"
+      "version": 45,
+      "hash": "6480af11a64199f3"
     }
   },
   "albums": {
@@ -1142,6 +1142,12 @@
       "partition": "D",
       "version": 3,
       "hash": "00d53b8e4d417518"
+    },
+    "68ff63fb82e0": {
+      "name": "Download",
+      "partition": "D",
+      "version": 1,
+      "hash": "9fe8689c00348be1"
     },
     "ca9351e5f2b5": {
       "name": "Dubai Seenu",

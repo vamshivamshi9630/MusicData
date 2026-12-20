@@ -2046,6 +2046,17 @@
     "partition": "D"
   },
   {
+    "id": "68ff63fb82e0",
+    "name": "Download",
+    "artist": "Sandy",
+    "year": 2026,
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "Download.png",
+    "songCount": 5,
+    "partition": "D"
+  },
+  {
     "id": "ca9351e5f2b5",
     "name": "Dubai Seenu",
     "artist": "Mani Sharma",
