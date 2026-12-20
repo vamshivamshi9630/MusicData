@@ -7,7 +7,7 @@
     "genre": "Tollywood Soundtrack",
     "language": "Telugu",
     "image": "Itlu Arjuna.png",
-    "songCount": 1
+    "songCount": 7
   },
   "songs": [
     {
@@ -26,6 +26,111 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 3593644
+    },
+    {
+      "id": "4703c98c6e62",
+      "title": "Chinni Chinni Song",
+      "normalizedTitle": "chinni chinni song",
+      "trackNumber": 2,
+      "duration": "4:13",
+      "durationSeconds": 253,
+      "audio": "Chinni Chinni Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Mohit Chauhan"
+      ],
+      "bitrate": 134090,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4484467
+    },
+    {
+      "id": "a7352a914d33",
+      "title": "Drive It Song",
+      "normalizedTitle": "drive it song",
+      "trackNumber": 3,
+      "duration": "1:51",
+      "durationSeconds": 111,
+      "audio": "Drive It Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Roshan",
+        "Adviteeya Vojjala"
+      ],
+      "bitrate": 134887,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2123797
+    },
+    {
+      "id": "3527d53b5de7",
+      "title": "Kotha Poradu Song",
+      "normalizedTitle": "kotha poradu song",
+      "trackNumber": 4,
+      "duration": "2:07",
+      "durationSeconds": 127,
+      "audio": "Kotha Poradu Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "SS Thaman",
+        "Prabha",
+        "Adviteeya Vojjala"
+      ],
+      "bitrate": 139348,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2466333
+    },
+    {
+      "id": "335b3d337a31",
+      "title": "Ranavihaara Song",
+      "normalizedTitle": "ranavihaara song",
+      "trackNumber": 5,
+      "duration": "4:56",
+      "durationSeconds": 296,
+      "audio": "Ranavihaara Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Vishal Dadlani"
+      ],
+      "bitrate": 131524,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 5122204
+    },
+    {
+      "id": "60303a77b07b",
+      "title": "Soul of Arjun (Hai Re Reprise) Song",
+      "normalizedTitle": "soul of arjun hai re reprise song",
+      "trackNumber": 6,
+      "duration": "4:17",
+      "durationSeconds": 257,
+      "audio": "Soul of Arjun (Hai Re Reprise) Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "SS Thaman"
+      ],
+      "bitrate": 125091,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4271598
+    },
+    {
+      "id": "c4239ac57b7c",
+      "title": "Yellow Chunni Song",
+      "normalizedTitle": "yellow chunni song",
+      "trackNumber": 7,
+      "duration": "3:30",
+      "durationSeconds": 210,
+      "audio": "Yellow Chunni Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Vishal Mishra"
+      ],
+      "bitrate": 132746,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3735407
     }
   ]
 }

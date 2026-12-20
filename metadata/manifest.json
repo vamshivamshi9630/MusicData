@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 44,
+  "manifestVersion": 45,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:14:41.614478Z",
+  "generatedAt": "2026-12-20T16:15:08.603814Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 44,
-      "hash": "c7b7659c75659989"
+      "version": 45,
+      "hash": "012d1532009dd37a"
     },
     "artists": {
-      "version": 43,
-      "hash": "dfb7bbce33f38d9d"
+      "version": 44,
+      "hash": "6829b577ad92e1c1"
     },
     "genres": {
-      "version": 42,
-      "hash": "fd45e4a8a4463ca2"
+      "version": 43,
+      "hash": "069df5f9d213dbcc"
     },
     "languages": {
-      "version": 42,
-      "hash": "7c5f0c79638e3f7a"
+      "version": 43,
+      "hash": "7745e0d7b71782e1"
     },
     "search": {
-      "version": 43,
-      "hash": "a021c9e22cbffc2c"
+      "version": 44,
+      "hash": "038bffaac1f70cab"
     }
   },
   "albums": {
@@ -1608,8 +1608,8 @@
     "9b6ae434c891": {
       "name": "Itlu Arjuna",
       "partition": "I",
-      "version": 3,
-      "hash": "cc5b8fe83d10518e"
+      "version": 4,
+      "hash": "71c778a15963fa12"
     },
     "e06a357c92cd": {
       "name": "Jaabilamma-Neeku-Antha-Kopama",
