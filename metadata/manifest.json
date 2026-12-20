@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 48,
+  "manifestVersion": 49,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:21:21.413501Z",
+  "generatedAt": "2026-12-20T16:21:41.403891Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 48,
-      "hash": "8c1ddb993b79006b"
+      "version": 49,
+      "hash": "71025a2b91ab4d91"
     },
     "artists": {
-      "version": 47,
-      "hash": "c080a3902647693b"
+      "version": 48,
+      "hash": "0d835943bf464909"
     },
     "genres": {
-      "version": 46,
-      "hash": "76e31ceb53ba3157"
+      "version": 47,
+      "hash": "096700959d781c8b"
     },
     "languages": {
-      "version": 46,
-      "hash": "39026b5eb391d213"
+      "version": 47,
+      "hash": "350cb47d76b6a9d9"
     },
     "search": {
-      "version": 47,
-      "hash": "d9048f1f14c773d1"
+      "version": 48,
+      "hash": "e55d9679ce58f732"
     }
   },
   "albums": {
@@ -1020,8 +1020,8 @@
     "f3ef1741d1f9": {
       "name": "DC - Tamil",
       "partition": "D",
-      "version": 3,
-      "hash": "d17d8bea7af543d3"
+      "version": 4,
+      "hash": "359583c17a848e1f"
     },
     "2c76a9482ff6": {
       "name": "DC – Tamil",

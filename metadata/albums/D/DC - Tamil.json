@@ -7,7 +7,7 @@
     "genre": "Tollywood Soundtrack",
     "language": "Telugu",
     "image": "DC - Tamil.png",
-    "songCount": 1
+    "songCount": 15
   },
   "songs": [
     {
@@ -26,6 +26,253 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 2333976
+    },
+    {
+      "id": "7eec13e3178d",
+      "title": "Aln’t Nobody Song",
+      "normalizedTitle": "alnt nobody song",
+      "trackNumber": 2,
+      "duration": "2:42",
+      "durationSeconds": 162,
+      "audio": "Aln’t Nobody Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Heisenberg",
+        "Ram Kumar"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2833877
+    },
+    {
+      "id": "df36c34ff1c4",
+      "title": "Bloody Valentine Song",
+      "normalizedTitle": "bloody valentine song",
+      "trackNumber": 3,
+      "duration": "1:41",
+      "durationSeconds": 101,
+      "audio": "Bloody Valentine Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 1858774
+    },
+    {
+      "id": "5905eece3ace",
+      "title": "Bum Baa Diga Diga Song",
+      "normalizedTitle": "bum baa diga diga song",
+      "trackNumber": 4,
+      "duration": "3:25",
+      "durationSeconds": 205,
+      "audio": "Bum Baa Diga Diga Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Vedan",
+        "Heisenberg"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3521003
+    },
+    {
+      "id": "b2663db81e07",
+      "title": "Das and Parvathi Song",
+      "normalizedTitle": "das and parvathi song",
+      "trackNumber": 5,
+      "duration": "3:01",
+      "durationSeconds": 181,
+      "audio": "Das and Parvathi Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3140655
+    },
+    {
+      "id": "2b5db701829b",
+      "title": "Don’t Give a Damn Song",
+      "normalizedTitle": "dont give a damn song",
+      "trackNumber": 6,
+      "duration": "3:05",
+      "durationSeconds": 185,
+      "audio": "Don’t Give a Damn Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Heisenberg"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3191644
+    },
+    {
+      "id": "aabe8b1dba76",
+      "title": "Echoes of DC Song",
+      "normalizedTitle": "echoes of dc song",
+      "trackNumber": 7,
+      "duration": "2:50",
+      "durationSeconds": 170,
+      "audio": "Echoes of DC Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2955495
+    },
+    {
+      "id": "12a30e948daa",
+      "title": "Hangova Song",
+      "normalizedTitle": "hangova song",
+      "trackNumber": 8,
+      "duration": "4:07",
+      "durationSeconds": 247,
+      "audio": "Hangova Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Heisenberg"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4194736
+    },
+    {
+      "id": "9255f48091e9",
+      "title": "Jaya Jaya Shankara Song",
+      "normalizedTitle": "jaya jaya shankara song",
+      "trackNumber": 9,
+      "duration": "2:57",
+      "durationSeconds": 177,
+      "audio": "Jaya Jaya Shankara Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3069171
+    },
+    {
+      "id": "6488fab72fd0",
+      "title": "Malayla Song",
+      "normalizedTitle": "malayla song",
+      "trackNumber": 10,
+      "duration": "2:17",
+      "durationSeconds": 137,
+      "audio": "Malayla Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2434280
+    },
+    {
+      "id": "9c3414f32984",
+      "title": "Namaste Song",
+      "normalizedTitle": "namaste song",
+      "trackNumber": 11,
+      "duration": "2:30",
+      "durationSeconds": 150,
+      "audio": "Namaste Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2632393
+    },
+    {
+      "id": "896cb57b17f7",
+      "title": "Raga of Madness Song",
+      "normalizedTitle": "raga of madness song",
+      "trackNumber": 12,
+      "duration": "3:18",
+      "durationSeconds": 198,
+      "audio": "Raga of Madness Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Vishal Mishra"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3411492
+    },
+    {
+      "id": "90772ffb803e",
+      "title": "Thaalam Trip Song",
+      "normalizedTitle": "thaalam trip song",
+      "trackNumber": 13,
+      "duration": "2:20",
+      "durationSeconds": 140,
+      "audio": "Thaalam Trip Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Shivapriya"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2482795
+    },
+    {
+      "id": "351676c246ab",
+      "title": "The Rose Song",
+      "normalizedTitle": "the rose song",
+      "trackNumber": 14,
+      "duration": "2:14",
+      "durationSeconds": 134,
+      "audio": "The Rose Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2379126
+    },
+    {
+      "id": "3725c24a12d5",
+      "title": "Vizhigale Song",
+      "normalizedTitle": "vizhigale song",
+      "trackNumber": 15,
+      "duration": "1:56",
+      "durationSeconds": 116,
+      "audio": "Vizhigale Song.mp3",
+      "composer": "Anirudh Ravichander",
+      "singers": [
+        "Anirudh Ravichander",
+        "Heisenberg"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2099927
     }
   ]
 }
