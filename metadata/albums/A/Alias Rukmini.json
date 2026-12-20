@@ -7,7 +7,7 @@
     "genre": "Telugu Soundtrack",
     "language": "Telugu",
     "image": "Alias Rukmini.png",
-    "songCount": 1
+    "songCount": 5
   },
   "songs": [
     {
@@ -26,6 +26,74 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 3676036
+    },
+    {
+      "id": "3e7671924ad7",
+      "title": "Alias Rukmini Title Theme Song",
+      "normalizedTitle": "alias rukmini title theme song",
+      "trackNumber": 2,
+      "duration": "2:04",
+      "durationSeconds": 124,
+      "audio": "Alias Rukmini Title Theme Song.mp3",
+      "composer": "Vijai Bulganin",
+      "singers": [
+        "Vijai Bulganin"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 2338796
+    },
+    {
+      "id": "c13372ad80c4",
+      "title": "Oo Rukmini Song",
+      "normalizedTitle": "oo rukmini song",
+      "trackNumber": 3,
+      "duration": "4:47",
+      "durationSeconds": 287,
+      "audio": "Oo Rukmini Song.mp3",
+      "composer": "Vijai Bulganin",
+      "singers": [
+        "Kaala Bhairava"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4953967
+    },
+    {
+      "id": "1d409767f747",
+      "title": "Pichhi Premalo Song",
+      "normalizedTitle": "pichhi premalo song",
+      "trackNumber": 4,
+      "duration": "3:48",
+      "durationSeconds": 228,
+      "audio": "Pichhi Premalo Song.mp3",
+      "composer": "Vijai Bulganin",
+      "singers": [
+        "Karthik"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3998094
+    },
+    {
+      "id": "4f8f0770123f",
+      "title": "Vethiki Rammani Song",
+      "normalizedTitle": "vethiki rammani song",
+      "trackNumber": 5,
+      "duration": "4:25",
+      "durationSeconds": 265,
+      "audio": "Vethiki Rammani Song.mp3",
+      "composer": "Vijai Bulganin",
+      "singers": [
+        "Adithya RK"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4602464
     }
   ]
 }
