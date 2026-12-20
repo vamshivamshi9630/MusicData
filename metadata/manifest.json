@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 47,
+  "manifestVersion": 48,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:21:04.311030Z",
+  "generatedAt": "2026-12-20T16:21:21.413501Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 47,
-      "hash": "c1c41ef0eae979b5"
+      "version": 48,
+      "hash": "8c1ddb993b79006b"
     },
     "artists": {
-      "version": 46,
-      "hash": "b4605155ba129b00"
+      "version": 47,
+      "hash": "c080a3902647693b"
     },
     "genres": {
-      "version": 45,
-      "hash": "4053296aed11f8bb"
+      "version": 46,
+      "hash": "76e31ceb53ba3157"
     },
     "languages": {
-      "version": 45,
-      "hash": "50690d2a662525e2"
+      "version": 46,
+      "hash": "39026b5eb391d213"
     },
     "search": {
-      "version": 46,
-      "hash": "af46f013e0b615b9"
+      "version": 47,
+      "hash": "d9048f1f14c773d1"
     }
   },
   "albums": {
@@ -3204,8 +3204,8 @@
     "3c7c002566f5": {
       "name": "Ramba Oorvasi Menaka",
       "partition": "R",
-      "version": 1,
-      "hash": "1eb5ef27da9556dd"
+      "version": 2,
+      "hash": "353f6604c0be3911"
     },
     "2a37f73ff827": {
       "name": "Ranabaali",

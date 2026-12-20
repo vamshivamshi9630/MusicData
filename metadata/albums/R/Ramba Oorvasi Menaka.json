@@ -7,7 +7,7 @@
     "genre": "Tollywood Soundtrack",
     "language": "Telugu",
     "image": "Ramba Oorvasi Menaka.png",
-    "songCount": 2
+    "songCount": 3
   },
   "songs": [
     {
@@ -43,6 +43,24 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 3646944
+    },
+    {
+      "id": "20d7837b6953",
+      "title": "Ramba Oorvasi Menaka Title Song",
+      "normalizedTitle": "ramba oorvasi menaka title song",
+      "trackNumber": 3,
+      "duration": "3:41",
+      "durationSeconds": 221,
+      "audio": "Ramba Oorvasi Menaka Title Song.mp3",
+      "composer": "Chaithan Bharadwaj",
+      "singers": [
+        "Dhanunjay Seepana",
+        "Sahithi Chaganti"
+      ],
+      "bitrate": 192000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "fileSize": 5358016
     }
   ]
 }
