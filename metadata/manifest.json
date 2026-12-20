@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 40,
+  "manifestVersion": 41,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:12:58.005917Z",
+  "generatedAt": "2026-12-20T16:13:21.015597Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 40,
-      "hash": "73bb13b9f82d3191"
+      "version": 41,
+      "hash": "407dc40552e80069"
     },
     "artists": {
-      "version": 39,
-      "hash": "e3b9e50a568443a9"
+      "version": 40,
+      "hash": "4cdfaa2ac2fbfa2f"
     },
     "genres": {
-      "version": 38,
-      "hash": "49f66886f0c947a1"
+      "version": 39,
+      "hash": "0b6b1afe9f4c3a91"
     },
     "languages": {
-      "version": 38,
-      "hash": "6e24255d1a2d5a3e"
+      "version": 39,
+      "hash": "afa477b2ac63e7c9"
     },
     "search": {
-      "version": 39,
-      "hash": "3a145d2b02d02968"
+      "version": 40,
+      "hash": "8fdfc582bd96e19a"
     }
   },
   "albums": {
@@ -4086,8 +4086,8 @@
     "16b7b34e0b25": {
       "name": "Vrushakarma",
       "partition": "V",
-      "version": 1,
-      "hash": "b6a44a9e911ea059"
+      "version": 2,
+      "hash": "4e7259a73ca4a7f0"
     },
     "f64b1f56c7fc": {
       "name": "War2",

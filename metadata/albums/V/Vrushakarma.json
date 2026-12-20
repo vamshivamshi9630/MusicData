@@ -7,7 +7,7 @@
     "genre": "Telugu Soundtrack",
     "language": "Telugu",
     "image": "Vrushakarma.png",
-    "songCount": 1
+    "songCount": 4
   },
   "songs": [
     {
@@ -26,6 +26,57 @@
       "sampleRate": 48000,
       "channels": 2,
       "fileSize": 4351800
+    },
+    {
+      "id": "8e1dc7d255d1",
+      "title": "Chalo Padhave Pathos Song",
+      "normalizedTitle": "chalo padhave pathos song",
+      "trackNumber": 2,
+      "duration": "4:25",
+      "durationSeconds": 265,
+      "audio": "Chalo Padhave Pathos Song.mp3",
+      "composer": "B. Ajaneesh Loknath",
+      "singers": [
+        "Sai Vignesh"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4521959
+    },
+    {
+      "id": "c81f86723e50",
+      "title": "Chalo Padhave Song",
+      "normalizedTitle": "chalo padhave song",
+      "trackNumber": 3,
+      "duration": "4:02",
+      "durationSeconds": 242,
+      "audio": "Chalo Padhave Song.mp3",
+      "composer": "B. Ajaneesh Loknath",
+      "singers": [
+        "Sai Vignesh"
+      ],
+      "bitrate": 124632,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4030447
+    },
+    {
+      "id": "1a8aaa62cb06",
+      "title": "Enchanted Devi Song",
+      "normalizedTitle": "enchanted devi song",
+      "trackNumber": 4,
+      "duration": "3:52",
+      "durationSeconds": 232,
+      "audio": "Enchanted Devi Song.mp3",
+      "composer": "B. Ajaneesh Loknath",
+      "singers": [
+        "Abby V"
+      ],
+      "bitrate": 127864,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3852289
     }
   ]
 }
