@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 36,
+  "manifestVersion": 37,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:11:29.612314Z",
+  "generatedAt": "2026-12-20T16:11:57.419680Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 36,
-      "hash": "d994760158f64fc5"
+      "version": 37,
+      "hash": "0931de9faf11c1bd"
     },
     "artists": {
-      "version": 35,
-      "hash": "087403fdbb74e0f9"
+      "version": 36,
+      "hash": "75692af794cda818"
     },
     "genres": {
-      "version": 34,
-      "hash": "e7b9c3500a0ff5fc"
+      "version": 35,
+      "hash": "6b3265f8c80faa36"
     },
     "languages": {
-      "version": 34,
-      "hash": "bb75d12bb7ad3d02"
+      "version": 35,
+      "hash": "0b0a75754ddb9206"
     },
     "search": {
-      "version": 35,
-      "hash": "cb60dc89c5f63863"
+      "version": 36,
+      "hash": "ea777e7e479af17d"
     }
   },
   "albums": {
@@ -4044,8 +4044,8 @@
     "3e0bada7be1b": {
       "name": "Vintara Saradaga",
       "partition": "V",
-      "version": 4,
-      "hash": "1d44ad2510b06df4"
+      "version": 5,
+      "hash": "759e8d8b62aed1bf"
     },
     "79588e9a76a9": {
       "name": "Virupaksha",

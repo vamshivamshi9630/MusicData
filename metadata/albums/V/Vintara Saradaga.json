@@ -7,7 +7,7 @@
     "genre": "Tollywood Soundtrack",
     "language": "Telugu",
     "image": "Vintara Saradaga.png",
-    "songCount": 2
+    "songCount": 3
   },
   "songs": [
     {
@@ -44,6 +44,23 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 4409979
+    },
+    {
+      "id": "ca425e37ca12",
+      "title": "Krishna Maya Song",
+      "normalizedTitle": "krishna maya song",
+      "trackNumber": 3,
+      "duration": "3:54",
+      "durationSeconds": 234,
+      "audio": "Krishna Maya Song.mp3",
+      "composer": "Vijai Bulganin",
+      "singers": [
+        "Ram Miriyala"
+      ],
+      "bitrate": 120248,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3761742
     }
   ]
 }
