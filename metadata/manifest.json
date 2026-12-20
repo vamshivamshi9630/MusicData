@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 49,
+  "manifestVersion": 50,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:21:41.403891Z",
+  "generatedAt": "2026-12-20T16:22:35.507157Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 49,
-      "hash": "71025a2b91ab4d91"
+      "version": 50,
+      "hash": "13283ce61f20dede"
     },
     "artists": {
-      "version": 48,
-      "hash": "0d835943bf464909"
+      "version": 49,
+      "hash": "37dd55b8da6c28b9"
     },
     "genres": {
-      "version": 47,
-      "hash": "096700959d781c8b"
+      "version": 48,
+      "hash": "180592d7d30de447"
     },
     "languages": {
-      "version": 47,
-      "hash": "350cb47d76b6a9d9"
+      "version": 48,
+      "hash": "89754e55e0532f4f"
     },
     "search": {
-      "version": 48,
-      "hash": "e55d9679ce58f732"
+      "version": 49,
+      "hash": "4b726f317d4bba0d"
     }
   },
   "albums": {
@@ -4082,6 +4082,12 @@
       "partition": "V",
       "version": 4,
       "hash": "91f4495b894677c2"
+    },
+    "d184210b98ba": {
+      "name": "Vishwanath And Sons – Tamil",
+      "partition": "V",
+      "version": 1,
+      "hash": "5dae0daf0288d121"
     },
     "4d0eb22ebf28": {
       "name": "Vizhithiru",

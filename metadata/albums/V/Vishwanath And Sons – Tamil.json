@@ -1,0 +1,99 @@
+{
+  "album": {
+    "id": "d184210b98ba",
+    "name": "Vishwanath And Sons – Tamil",
+    "year": 2026,
+    "musicDirector": "GV Prakash Kumar",
+    "genre": "Tamil Soundtrack",
+    "language": "Tamil",
+    "image": "Vishwanath And Sons – Tamil.png",
+    "songCount": 5
+  },
+  "songs": [
+    {
+      "id": "102b77f7c4cd",
+      "title": "Paalmazhai Song",
+      "normalizedTitle": "paalmazhai song",
+      "trackNumber": 1,
+      "duration": "3:43",
+      "durationSeconds": 223,
+      "audio": "Paalmazhai Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "G. V. Prakash"
+      ],
+      "bitrate": 131374,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3849602
+    },
+    {
+      "id": "85430c163ef7",
+      "title": "Pattampoochi Song",
+      "normalizedTitle": "pattampoochi song",
+      "trackNumber": 2,
+      "duration": "3:25",
+      "durationSeconds": 205,
+      "audio": "Pattampoochi Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "Sublahshini"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4080902
+    },
+    {
+      "id": "2e96a8b840ee",
+      "title": "The One Rule Song",
+      "normalizedTitle": "the one rule song",
+      "trackNumber": 3,
+      "duration": "3:07",
+      "durationSeconds": 187,
+      "audio": "The One Rule Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "Gana Kadhar"
+      ],
+      "bitrate": 125068,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3171971
+    },
+    {
+      "id": "88f90d264110",
+      "title": "The Wedding Song",
+      "normalizedTitle": "the wedding song",
+      "trackNumber": 4,
+      "duration": "3:42",
+      "durationSeconds": 222,
+      "audio": "The Wedding Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "Surya"
+      ],
+      "bitrate": 123623,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3801780
+    },
+    {
+      "id": "5fade6d1c891",
+      "title": "Uyire Uyire Song",
+      "normalizedTitle": "uyire uyire song",
+      "trackNumber": 5,
+      "duration": "3:23",
+      "durationSeconds": 203,
+      "audio": "Uyire Uyire Song.mp3",
+      "composer": "GV Prakash Kumar",
+      "singers": [
+        "G. V. Prakash"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3601869
+    }
+  ]
+}
