@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 35,
+  "manifestVersion": 36,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:11:04.308361Z",
+  "generatedAt": "2026-12-20T16:11:29.612314Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 35,
-      "hash": "a57be55f445d3841"
+      "version": 36,
+      "hash": "d994760158f64fc5"
     },
     "artists": {
-      "version": 34,
-      "hash": "ae51d1dc913ec7ed"
+      "version": 35,
+      "hash": "087403fdbb74e0f9"
     },
     "genres": {
-      "version": 33,
-      "hash": "9b011b7ed77fca35"
+      "version": 34,
+      "hash": "e7b9c3500a0ff5fc"
     },
     "languages": {
-      "version": 33,
-      "hash": "5d510ef5df8daf4a"
+      "version": 34,
+      "hash": "bb75d12bb7ad3d02"
     },
     "search": {
-      "version": 34,
-      "hash": "a381e33e8d2b9963"
+      "version": 35,
+      "hash": "cb60dc89c5f63863"
     }
   },
   "albums": {
@@ -986,6 +986,12 @@
       "partition": "D",
       "version": 3,
       "hash": "8e90056cf51b5005"
+    },
+    "47c7ef39cfa6": {
+      "name": "Dada",
+      "partition": "D",
+      "version": 1,
+      "hash": "08047129c4652814"
     },
     "569d7dc1611b": {
       "name": "Daddy",

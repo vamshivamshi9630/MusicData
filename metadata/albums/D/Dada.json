@@ -1,0 +1,51 @@
+{
+  "album": {
+    "id": "47c7ef39cfa6",
+    "name": "Dada",
+    "year": 2026,
+    "musicDirector": "SS Thaman",
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "Dada.png",
+    "songCount": 2
+  },
+  "songs": [
+    {
+      "id": "a76e56760df0",
+      "title": "Dada Dhamaka Song",
+      "normalizedTitle": "dada dhamaka song",
+      "trackNumber": 1,
+      "duration": "4:01",
+      "durationSeconds": 241,
+      "audio": "Dada Dhamaka Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Balakrishna",
+        "Sree Poornima"
+      ],
+      "bitrate": 320000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 10039240
+    },
+    {
+      "id": "a13226586047",
+      "title": "Shivametthara Jangama Song",
+      "normalizedTitle": "shivametthara jangama song",
+      "trackNumber": 2,
+      "duration": "4:04",
+      "durationSeconds": 244,
+      "audio": "Shivametthara Jangama Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Kareemullah",
+        "Sri krishna",
+        "Jangi Reddy"
+      ],
+      "bitrate": 258352,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 8261609
+    }
+  ]
+}

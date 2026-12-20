@@ -1760,6 +1760,17 @@
     "partition": "D"
   },
   {
+    "id": "47c7ef39cfa6",
+    "name": "Dada",
+    "artist": "SS Thaman",
+    "year": 2026,
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "Dada.png",
+    "songCount": 2,
+    "partition": "D"
+  },
+  {
     "id": "569d7dc1611b",
     "name": "Daddy",
     "artist": "S. A. Rajkumar",
