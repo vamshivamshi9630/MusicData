@@ -7,7 +7,7 @@
     "genre": "Telugu Soundtrack",
     "language": "Telugu",
     "image": "Mysaa.png",
-    "songCount": 1
+    "songCount": 3
   },
   "songs": [
     {
@@ -26,6 +26,41 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 4597386
+    },
+    {
+      "id": "a91076f042bc",
+      "title": "Osey Ramulamma Song",
+      "normalizedTitle": "osey ramulamma song",
+      "trackNumber": 2,
+      "duration": "3:27",
+      "durationSeconds": 207,
+      "audio": "Osey Ramulamma Song.mp3",
+      "composer": "Jakes Bejoy",
+      "singers": [
+        "Vandemataram Srinivas",
+        "Swarnalatha"
+      ],
+      "bitrate": 320000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "fileSize": 8336896
+    },
+    {
+      "id": "38c2fa4f2ffc",
+      "title": "Yenati Varamo Nuvvu Song",
+      "normalizedTitle": "yenati varamo nuvvu song",
+      "trackNumber": 3,
+      "duration": "4:30",
+      "durationSeconds": 270,
+      "audio": "Yenati Varamo Nuvvu Song.mp3",
+      "composer": "Jakes Bejoy",
+      "singers": [
+        "Krishna Tejasvi"
+      ],
+      "bitrate": 192000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 6519204
     }
   ]
 }

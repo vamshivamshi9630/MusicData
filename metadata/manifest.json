@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 43,
+  "manifestVersion": 44,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:14:14.713620Z",
+  "generatedAt": "2026-12-20T16:14:41.614478Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 43,
-      "hash": "b6e8e1389816e3e5"
+      "version": 44,
+      "hash": "c7b7659c75659989"
     },
     "artists": {
-      "version": 42,
-      "hash": "e64b074f3a408732"
+      "version": 43,
+      "hash": "dfb7bbce33f38d9d"
     },
     "genres": {
-      "version": 41,
-      "hash": "fc4e93112e8e180f"
+      "version": 42,
+      "hash": "fd45e4a8a4463ca2"
     },
     "languages": {
-      "version": 41,
-      "hash": "268e7fa898084a99"
+      "version": 42,
+      "hash": "7c5f0c79638e3f7a"
     },
     "search": {
-      "version": 42,
-      "hash": "ae42d4a92abdf915"
+      "version": 43,
+      "hash": "a021c9e22cbffc2c"
     }
   },
   "albums": {
@@ -2520,8 +2520,8 @@
     "3ff93dcdc7aa": {
       "name": "Mysaa",
       "partition": "M",
-      "version": 1,
-      "hash": "3143767ec71f379a"
+      "version": 2,
+      "hash": "c43bafe35c870051"
     },
     "6b15355399fd": {
       "name": "Naa Autograph",
