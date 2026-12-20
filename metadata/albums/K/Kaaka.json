@@ -1,0 +1,31 @@
+{
+  "album": {
+    "id": "f09fb23b548f",
+    "name": "Kaaka",
+    "year": 2027,
+    "musicDirector": "SS Thaman",
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "Kaaka.png",
+    "songCount": 1
+  },
+  "songs": [
+    {
+      "id": "69644fdc63d4",
+      "title": "Fomo Song",
+      "normalizedTitle": "fomo song",
+      "trackNumber": 1,
+      "duration": "4:44",
+      "durationSeconds": 284,
+      "audio": "Fomo Song.mp3",
+      "composer": "Thaman S",
+      "singers": [
+        "Dhanush"
+      ],
+      "bitrate": 320000,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 11438855
+    }
+  ]
+}

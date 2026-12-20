@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 39,
+  "manifestVersion": 40,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:12:35.303792Z",
+  "generatedAt": "2026-12-20T16:12:58.005917Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 39,
-      "hash": "493ba961b4a7c974"
+      "version": 40,
+      "hash": "73bb13b9f82d3191"
     },
     "artists": {
-      "version": 38,
-      "hash": "b9ea54aea9d132f8"
+      "version": 39,
+      "hash": "e3b9e50a568443a9"
     },
     "genres": {
-      "version": 37,
-      "hash": "c7139a7e29bf117f"
+      "version": 38,
+      "hash": "49f66886f0c947a1"
     },
     "languages": {
-      "version": 37,
-      "hash": "9feb3cfc6740dc95"
+      "version": 38,
+      "hash": "6e24255d1a2d5a3e"
     },
     "search": {
-      "version": 38,
-      "hash": "bf110ee6832c6738"
+      "version": 39,
+      "hash": "3a145d2b02d02968"
     }
   },
   "albums": {
@@ -1778,6 +1778,12 @@
       "partition": "J",
       "version": 3,
       "hash": "9d77603688a798ac"
+    },
+    "f09fb23b548f": {
+      "name": "Kaaka",
+      "partition": "K",
+      "version": 1,
+      "hash": "340788f3cbaea527"
     },
     "9934b5e631a6": {
       "name": "Kalidasu",

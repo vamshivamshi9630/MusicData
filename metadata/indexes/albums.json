@@ -3212,6 +3212,17 @@
     "partition": "J"
   },
   {
+    "id": "f09fb23b548f",
+    "name": "Kaaka",
+    "artist": "SS Thaman",
+    "year": 2027,
+    "genre": "Telugu Soundtrack",
+    "language": "Telugu",
+    "image": "Kaaka.png",
+    "songCount": 1,
+    "partition": "K"
+  },
+  {
     "id": "9934b5e631a6",
     "name": "Kalidasu",
     "artist": "Chakri",
