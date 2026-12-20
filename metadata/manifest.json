@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 46,
+  "manifestVersion": 47,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-12-20T16:20:32.310236Z",
+  "generatedAt": "2026-12-20T16:21:04.311030Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 46,
-      "hash": "9d3778e567e9a1ad"
+      "version": 47,
+      "hash": "c1c41ef0eae979b5"
     },
     "artists": {
-      "version": 45,
-      "hash": "461eaf5f60e1afd5"
+      "version": 46,
+      "hash": "b4605155ba129b00"
     },
     "genres": {
-      "version": 44,
-      "hash": "c2069bc6ca72a2fc"
+      "version": 45,
+      "hash": "4053296aed11f8bb"
     },
     "languages": {
-      "version": 44,
-      "hash": "615c3a88a0a1b423"
+      "version": 45,
+      "hash": "50690d2a662525e2"
     },
     "search": {
-      "version": 45,
-      "hash": "6480af11a64199f3"
+      "version": 46,
+      "hash": "af46f013e0b615b9"
     }
   },
   "albums": {
@@ -1230,8 +1230,8 @@
     "49a70bd1e731": {
       "name": "Epic",
       "partition": "E",
-      "version": 4,
-      "hash": "3fc1e829f6a3725d"
+      "version": 5,
+      "hash": "150ce0637da587d4"
     },
     "ac022806d455": {
       "name": "Express Raja",
