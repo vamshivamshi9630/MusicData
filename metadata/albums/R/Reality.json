@@ -7,7 +7,7 @@
     "genre": "Telugu Soundtrack",
     "language": "Telugu",
     "image": "Reality.png",
-    "songCount": 1
+    "songCount": 4
   },
   "songs": [
     {
@@ -26,6 +26,60 @@
       "sampleRate": 44100,
       "channels": 2,
       "fileSize": 2768087
+    },
+    {
+      "id": "a9527ef6b1bb",
+      "title": "Raghukula Tilaka Song",
+      "normalizedTitle": "raghukula tilaka song",
+      "trackNumber": 2,
+      "duration": "3:41",
+      "durationSeconds": 221,
+      "audio": "Raghukula Tilaka Song.mp3",
+      "composer": "Bheems Ceciroleo",
+      "singers": [
+        "Kondala Swamy"
+      ],
+      "bitrate": 128000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "fileSize": 3587584
+    },
+    {
+      "id": "786d75f46c45",
+      "title": "Rutthuu Song",
+      "normalizedTitle": "rutthuu song",
+      "trackNumber": 3,
+      "duration": "3:13",
+      "durationSeconds": 193,
+      "audio": "Rutthuu Song.mp3",
+      "composer": "Bheems Ceciroleo",
+      "singers": [
+        "Kapil Kapilan"
+      ],
+      "bitrate": 133443,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 3386406
+    },
+    {
+      "id": "875a65699821",
+      "title": "Sangeeth Song",
+      "normalizedTitle": "sangeeth song",
+      "trackNumber": 4,
+      "duration": "4:47",
+      "durationSeconds": 287,
+      "audio": "Sangeeth Song.mp3",
+      "composer": "Bheems Ceciroleo",
+      "singers": [
+        "Sri Krishna",
+        "Sahithi Chaganti",
+        "Raghu Kunche",
+        "Rohini Soratt"
+      ],
+      "bitrate": 135791,
+      "sampleRate": 44100,
+      "channels": 2,
+      "fileSize": 4918262
     }
   ]
 }

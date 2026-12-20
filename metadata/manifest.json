@@ -1,29 +1,29 @@
 {
-  "manifestVersion": 34,
+  "manifestVersion": 35,
   "schemaVersion": "1.0",
   "generatorVersion": "2.0.0",
-  "generatedAt": "2026-11-13T08:31:33.483701Z",
+  "generatedAt": "2026-12-20T16:11:04.308361Z",
   "compression": "none",
   "indexes": {
     "albums": {
-      "version": 34,
-      "hash": "b6e865390186b44d"
+      "version": 35,
+      "hash": "a57be55f445d3841"
     },
     "artists": {
-      "version": 33,
-      "hash": "3c3674420ceb46dc"
+      "version": 34,
+      "hash": "ae51d1dc913ec7ed"
     },
     "genres": {
-      "version": 32,
-      "hash": "bb54560b48dc7eac"
+      "version": 33,
+      "hash": "9b011b7ed77fca35"
     },
     "languages": {
-      "version": 32,
-      "hash": "88bfcdce03d73145"
+      "version": 33,
+      "hash": "5d510ef5df8daf4a"
     },
     "search": {
-      "version": 33,
-      "hash": "956ba8f798176c1e"
+      "version": 34,
+      "hash": "a381e33e8d2b9963"
     }
   },
   "albums": {
@@ -3216,8 +3216,8 @@
     "d7ac1d220e6a": {
       "name": "Reality",
       "partition": "R",
-      "version": 1,
-      "hash": "2e666e77fc1598bf"
+      "version": 2,
+      "hash": "f710806badfa2158"
     },
     "52a39733bfab": {
       "name": "Rebel",
